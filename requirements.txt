@@ -1,6 +1,21 @@
+langgraph
 langchain
-langchain_community
-langchain-openai
-langchain-groq
+langsmith
 python-dotenv
-langchain-google-genai
+langchain-groq 
+langchain_tavily
+langgraph>=0.4.8
+langsmith>=0.3.45
+langchain-mcp-adapters
+mcp
+langgraph-cli[inmem]
+transformers
+# torch==2.9.0
+sentence-transformers
+PyPDF
+pypdf
+pymupdf
+chromadb
+faiss-cpu
+deepagents
+tavily-python

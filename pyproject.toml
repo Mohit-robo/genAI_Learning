@@ -14,3 +14,10 @@ dependencies = [
     "langchain-openai>=1.2.2",
     "python-dotenv>=1.2.2",
 ]
+
+[dependency-groups]
+dev = [
+    "deepagents>=0.6.8",
+    "sentence-transformers>=5.5.1",
+    "tavily-python>=0.7.25",
+]
