@@ -13,7 +13,10 @@ dependencies = [
     "langchain-ollama>=1.1.0",
     "langchain-openai>=1.2.2",
     "matplotlib>=3.10.9",
+    "paddleocr>=3.7.0",
+    "paddlepaddle",
     "python-dotenv>=1.2.2",
+    "torchvision==0.24.0",
 ]
 
 [dependency-groups]
@@ -23,3 +26,7 @@ dev = [
     "sentence-transformers>=5.5.1",
     "tavily-python>=0.7.25",
 ]
+
+[[tool.uv.index]]
+url = "https://download.pytorch.org/whl/cu130"
+default = true
