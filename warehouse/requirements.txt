@@ -1,0 +1,4 @@
+ipykernel==7.4.0
+jupyterlab==4.7.0
+mlflow==3.19.0
+openai-agents==0.30.0
